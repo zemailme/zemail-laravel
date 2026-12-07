@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.1.1](https://github.com/zemailme/zemail-laravel/compare/v1.1.0...v1.1.1) (2026-12-07)
+
+### Bug Fixes
+
+* update base_uri to https://app.zemail.me/api ([408064a](https://github.com/zemailme/zemail-laravel/commit/408064a2e723c3df600e20dc179b6f833dd1808c))
+
 ## 1.1.0 (2026-08-16)
 
 ### Features
