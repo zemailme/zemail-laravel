@@ -24,6 +24,6 @@ class TestCase extends Orchestra
     public function getEnvironmentSetUp($app)
     {
         config()->set('zemail.api_key', 'test-api-key');
-        config()->set('zemail.base_uri', 'https://zemail.me');
+        config()->set('zemail.base_uri', 'https://app.zemail.me/api');
     }
 }

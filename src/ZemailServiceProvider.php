@@ -22,7 +22,7 @@ class ZemailServiceProvider extends ServiceProvider
             return new Client(
                 $config['api_key'] ?? '',
                 $config['version'] ?? '2026-04-23',
-                ['base_uri' => $config['base_uri'] ?? 'https://zemail.me/api']
+                ['base_uri' => $config['base_uri'] ?? 'https://app.zemail.me/api']
             );
         });
 

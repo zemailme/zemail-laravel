@@ -5,7 +5,7 @@
 [![PHP Version](https://img.shields.io/packagist/php-v/zemailme/zemail-laravel.svg?style=flat-square)](https://packagist.org/packages/zemailme/zemail-laravel)
 [![License](https://img.shields.io/github/license/zemailme/zemail-laravel?style=flat-square)](https://github.com/zemailme/zemail-laravel/blob/main/LICENSE)
 
-The official Laravel wrapper for the [Zemail API](https://zemail.me). Generate disposable, temporary emails, fetch messages, and manage your account seamlessly from within your Laravel applications.
+The official Laravel wrapper for the [Zemail API](https://app.zemail.me). Generate disposable, temporary emails, fetch messages, and manage your account seamlessly from within your Laravel applications.
 
 ---
 
@@ -29,6 +29,12 @@ This will create a `config/zemail.php` file in your app. Add your API key to you
 
 ```env
 ZEMAIL_API_KEY=your_api_key_here
+```
+
+By default, the SDK connects to `https://app.zemail.me/api`. You can override this in your `.env` file if needed:
+
+```env
+ZEMAIL_BASE_URI=https://app.zemail.me/api
 ```
 
 ## 🚀 Usage

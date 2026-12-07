@@ -31,5 +31,5 @@ return [
     | The base URI for the Zemail API.
     |
     */
-    'base_uri' => env('ZEMAIL_BASE_URI', 'https://zemail.me/api'),
+    'base_uri' => env('ZEMAIL_BASE_URI', 'https://app.zemail.me/api'),
 ];

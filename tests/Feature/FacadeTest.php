@@ -19,4 +19,12 @@ class FacadeTest extends TestCase
     {
         $this->assertInstanceOf(Client::class, Zemail::getFacadeRoot());
     }
+
+    public function test_it_configures_the_default_base_uri()
+    {
+        $client = app(Client::class);
+        $baseUri = (string) $client->getHttpClient()->getConfig('base_uri');
+
+        $this->assertSame('https://app.zemail.me/api', $baseUri);
+    }
 }
